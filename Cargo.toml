@@ -28,7 +28,7 @@ tokio-util = "0.7"
 async-trait = "0.1"
 ulid = "2"
 chrono = { version = "0.4", features = ["serde"] }
-nostr = "0.44"
+nostr = "0.45"
 nostr-sdk = "0.44"
 tokio-tungstenite = "0.26"
 rusqlite = { version = "0.40", features = ["bundled"] }
